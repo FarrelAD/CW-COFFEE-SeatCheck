@@ -24,14 +24,14 @@ Welcome to **CW-COFFEE-SeatCheck**. This repository is a real-time cafe seat ava
 
 - **Framework**: Next.js 16.1.1 (App Router)
 - **UI Library**: React 19.2.3, Tailwind CSS v4, Lucide React icons
-- **Language**: TypeScript 5 (Strict Mode)
+- **Language**: TypeScript 6 (Strict Mode)
 - **Deployment Platform**: GitHub Pages (`https://cw-seatcheck.farrelad.com` via `public/CNAME`)
 - **Backend Services**: Firebase v12 (Client-side SDK)
   - Firebase Realtime Database (real-time seat occupancy & updates)
   - Firebase Authentication (admin auth)
   - Firebase Firestore & Storage
 - **Package Manager**: `pnpm@11.18.0` (with pinned dependency build authorization in `pnpm-workspace.yaml`)
-- **Runtime Environment**: Node.js `22.14.0`
+- **Runtime Environment**: Node.js `26.15.0` (pinned via [`.nvmrc`](./.nvmrc) and `engines` in [`package.json`](./package.json))
 
 ---
 

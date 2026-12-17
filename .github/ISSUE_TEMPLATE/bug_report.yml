@@ -1,0 +1,75 @@
+name: Bug report
+description: Report a bug to help us improve CW-COFFEE-SeatCheck
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to fill out this bug report! Before submitting, please search existing issues to avoid duplicates.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug you encountered. Include error messages, logs, or screenshots if available.
+      placeholder: "Tell us what you see."
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Provide a minimal, reproducible scenario.
+      placeholder: |
+        1. Run `pnpm dev`
+        2. Navigate to `/category/outlet/...`
+        3. Click on...
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      description: Which part of CW-COFFEE-SeatCheck is affected?
+      options:
+        - Customer UI (Landing / Outlets / Seat Checking)
+        - Admin Dashboard
+        - QR Code Scanner / Geolocation
+        - Firebase Integration (RTDB / Auth / Firestore)
+        - Static Export Build / Routing
+        - CI/CD Workflows
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Environment & Versions
+      description: Relevant versions (Node.js, pnpm, OS, browser, branch/commit).
+      placeholder: "e.g. Node 26.15.0, pnpm 11.18.0, Windows 11, Chrome"
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs & Stack Traces
+      description: Paste any relevant console or build output here.
+      render: shell
+    validations:
+      required: false
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Checklist
+      options:
+        - label: I have searched for an existing issue about this bug
+          required: true
+        - label: I have provided all the information requested above
+          required: true

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation & Guides
+    url: https://github.com/FarrelAD/CW-COFFEE-SeatCheck/blob/main/CONTRIBUTING.md
+    about: Please check CONTRIBUTING.md, AGENTS.md, and docs/ before opening an issue for general questions.
