@@ -3,6 +3,7 @@ packages:
 auditConfig: {}
 allowBuilds:
   "@firebase/util": true
+  "@parcel/watcher": false
   cypress: true
   esbuild: true
   protobufjs: true
